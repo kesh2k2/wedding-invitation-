@@ -35,7 +35,7 @@ jobs:
       - run: npm run test:integration
       # A list of everything that ships, for tracking vulnerabilities later.
       - run: npm sbom --sbom-format cyclonedx > sbom.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: sbom
           path: sbom.json
